@@ -14,7 +14,7 @@ ENDPOINTS = {
         "disable_thinking": True,
     },
     "local_soul": {
-        "url":     "https://api.cometapi.com/v1",
+        "url":     " ",
         "api_key": "",
         "model":   "gpt-4o-mini",
         "disable_thinking": False,
