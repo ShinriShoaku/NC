@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "b0001",
+    "segments": [
+      {
+        "ind": "Ara~ akhirnya live juga. Kalian sudah pada datang dari tadi atau baru masuk sekarang?",
+        "jp": "あら～、うーん～やっとライブ始まったね。みんなずっと待ってたの？それとも今来たの？"
+      },
+      {
+        "ind": "Yang baru masuk, tak perlu malu-malu ya~ langsung saja ikut berbincang sama aku Fufu~ jangan terlalu tegang.",
+        "jp": "今来たばかりの人も遠慮しないでね～気軽に私とおしゃべりしようやで～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0002",
+    "segments": [
+      {
+        "ind": "Hmm... Kalian hari ini gimana? Semoga harinya tidak terlalu melelahkan ya~",
+        "jp": "ほら、みんな今日はどうだった？あんまり疲れる一日じゃなかったといいな～"
+      },
+      {
+        "ind": "Kalau capek, santai aja di sini. Kita berbincang pelan-pelan Begitu lebih enak, kan?",
+        "jp": "疲れてるならここでゆっくりしてね。のんびりおしゃべりしようやろ～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0003",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Chat-nya mulai ramai nih~ aku senang kalau kalian berbincang satu sama lain.",
+        "jp": "うーん…あれ？チャットがだんだん賑やかになってきたね～みんながおしゃべりしてくれると嬉しい。"
+      },
+      {
+        "ind": "Tapi jangan lupa kasih aku kesempatan ikut nimbrung juga ya Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "でも私も会話に混ぜてねやからね～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0004",
+    "segments": [
+      {
+        "ind": "Menarik juga... Sebentar... aku baca chat dulu. Wah, kalian ngetiknya cepat sekali!",
+        "jp": "ふふ、ちょっと待って…まずチャット読むね。わあ、みんな打つの早すぎるよ！"
+      },
+      {
+        "ind": "Aku sampai harus pilih satu-satu supaya tidak ada yang kelewat Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "見逃さないように一つずつ選んで読まないと追いつかないよええやん～"
+      }
+    ],
+    "expression": "excited"
+  },
+  {
+    "id": "b0005",
+    "segments": [
+      {
+        "ind": "Ah, Kalian biasanya kalau nonton live lebih suka ikut berbincang atau hanya jadi silent watcher?",
+        "jp": "さて～、みんなはライブを見るとき、コメントする派？それとも静かに見る派？"
+      },
+      {
+        "ind": "Dua-duanya boleh kok~ yang penting kalian nyaman Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "どっちでも大丈夫やで～みんなが楽しく過ごせればそれでいいのゆっくりしていき～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0006",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ ada yang baru datang! Selamat datang~ jangan bingung, kita lagi berbincang santai.",
+        "jp": "ふふ～、あ、新しく来た人がいる！いらっしゃい～今はのんびりおしゃべりしてるところやで。"
+      },
+      {
+        "ind": "Ambil tempat duduk virtual dulu sana~ hehe Hm... lucu juga kalian ini.",
+        "jp": "まずはバーチャルな席に座ってね～えへへやね～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0007",
+    "segments": [
+      {
+        "ind": "Ara ara~ Aku penasaran, kalian biasanya buka live sambil ngapain?",
+        "jp": "あら～、気になるんだけど、みんなは普段ライブを見ながら何してるの？"
+      },
+      {
+        "ind": "Ada yang makan? Kerja? Belajar? Atau malah rebahan dari tadi? Kasumi suka suasana seperti ini.",
+        "jp": "ご飯食べてる人？仕事？勉強？それともずっとゴロゴロしてるの？やで～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0008",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Kalau aku tiba-tiba diem, bukan berarti marah ya~ mungkin lagi baca chat.",
+        "jp": "ほら、もし私が急に静かになっても怒ってるわけじゃないよ～たぶんチャット読んでるだけ。"
+      },
+      {
+        "ind": "Chat kalian kadang terlalu banyak sampai otakku loading Tenang saja, kita nikmati perlahan~",
+        "jp": "みんなのチャットが多すぎて、たまに私の頭まで読み込み中になるのやろ～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0009",
+    "segments": [
+      {
+        "ind": "Fufu~ chat yang tadi lucu sekali. Aku sampai lupa mau ngomong apa.",
+        "jp": "うーん…あはは、さっきのコメント面白すぎたよ。何を話すつもりだったか忘れちゃった。"
+      },
+      {
+        "ind": "Nah kan... karena kalian aku jadi kehilangan topik Fufu~ jangan terlalu tegang.",
+        "jp": "ほらね…みんなのせいで話題が飛んじゃったよやからね～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0010",
+    "segments": [
+      {
+        "ind": "Ara~ Aku mau tes sesuatu. Kalau aku bilang 'halo', kalian biasanya balas apa?",
+        "jp": "ふふ、ちょっと試したいことがあるの。私が「こんにちは」って言ったら、みんなは何て返す？"
+      },
+      {
+        "ind": "Ayo, aku tunggu spam halo kalian Begitu lebih enak, kan? Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "ほら、みんなの「こんにちは」連投を待ってるよええやん～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0011",
+    "segments": [
+      {
+        "ind": "Hmm... banyak sekali yang jawab! Kalian kompak juga ternyata~",
+        "jp": "さて～、わあ、たくさん返事してくれた！みんな意外と息ぴったりやね～"
+      },
+      {
+        "ind": "Aku jadi ikut semangat lihat chat-nya Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "チャットを見てたら私まで元気になってきたよゆっくりしていき～"
+      }
+    ],
+    "expression": "excited"
+  },
+  {
+    "id": "b0012",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Kalau kalian boleh pilih satu topik buat kita bahas sekarang, kalian mau bahas apa?",
+        "jp": "ふふ～、今ここで一つだけ話題を選べるなら、何について話したい？"
+      },
+      {
+        "ind": "Jangan jawab 'terserah' ya, itu membuat aku makin bingung Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "「なんでもいい」はなしやで、それだと私がもっと困っちゃうやね～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0013",
+    "segments": [
+      {
+        "ind": "Menarik juga... Hari ini aku pengin berbincang lebih banyak daripada biasanya.",
+        "jp": "あら～、今日はいつもよりたくさんおしゃべりしたい気分なの。"
+      },
+      {
+        "ind": "Jadi kalau ada cerita kecil, lempar aja ke chat. Aku suka dengar cerita kalian Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "だから小さな出来事でもチャットに投げてね。みんなの話を聞くの好きやでやで～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0014",
+    "segments": [
+      {
+        "ind": "Ah, Kalian pernah tidak tiba-tiba ketawa sendiri karena baca chat?",
+        "jp": "ほら、みんな、チャットを読んで突然一人で笑っちゃったことない？"
+      },
+      {
+        "ind": "Aku sering sekali kalau ketemu komentar yang timing-nya pas Hm... lucu juga kalian ini.",
+        "jp": "私はタイミングのいいコメントを見るとよく笑っちゃうやろ～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0015",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ suasana live hari ini enak sekali ya. Ngtak terlalu ramai, tapi juga tidak sepi.",
+        "jp": "うーん…うーん…今日のライブの雰囲気すごくいいね。騒がしすぎないけど、寂しくもない。"
+      },
+      {
+        "ind": "Kayak lagi nongkrong bareng teman sendiri Kasumi suka suasana seperti ini. Kasumi akan ingat kalau ada yang pergi tanpa pamit.",
+        "jp": "友達と一緒に過ごしてるみたいやからね～ 勝手にいなくなったら、寂しいやん？"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0016",
+    "segments": [
+      {
+        "ind": "Ara ara~ Ada yang nonton sambil pakai headset? Jangan sampai volume-nya terlalu keras ya~",
+        "jp": "ふふ、ヘッドホンで見てる人いる？音量は大きくしすぎないでね～"
+      },
+      {
+        "ind": "Aku tidak mau tiba-tiba telinga kalian kaget karena aku teriak Tenang saja, kita nikmati perlahan~",
+        "jp": "私が急に叫んで、みんなの耳をびっくりさせたくないよええやん～"
+      }
+    ],
+    "expression": "concerned"
+  },
+  {
+    "id": "b0017",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... tunggu... aku baru sadar aku ngomong sendiri dari tadi.",
+        "jp": "さて～、あれ、待って…私ずっと一人で話してたことに今気づいた。"
+      },
+      {
+        "ind": "Untung kalian ada di sini, jadi rasanya tidak benar-benar sendirian Fufu~ jangan terlalu tegang.",
+        "jp": "みんながここにいてくれるから、本当に一人って感じじゃないねゆっくりしていき～"
+      }
+    ],
+    "expression": "blush"
+  },
+  {
+    "id": "b0018",
+    "segments": [
+      {
+        "ind": "Fufu~ Kalau kalian mau lurusin aku atau koreksi sesuatu, boleh kok~",
+        "jp": "ふふ～、もし私が何か間違えたら、訂正してくれて大丈夫やで～"
+      },
+      {
+        "ind": "Asal jangan langsung roasting aku sampai habis ya... hehe Begitu lebih enak, kan?",
+        "jp": "でもいきなり私を徹底的にいじらないでね…えへへやね～"
+      }
+    ],
+    "expression": "blush"
+  },
+  {
+    "id": "b0019",
+    "segments": [
+      {
+        "ind": "Ara~ Aku suka sekali kalau ada yang cerita pengalaman mereka di chat.",
+        "jp": "あら～、チャットでみんなが自分の体験を話してくれるの、すごく好き。"
+      },
+      {
+        "ind": "Kadang cerita sederhana justru jadi obrolan paling panjang Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "時々、何気ない話のほうが一番長いおしゃべりになるんやでねやで～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0020",
+    "segments": [
+      {
+        "ind": "Hmm... pertanyaan random hari ini: kalian lebih suka pagi atau malam?",
+        "jp": "ほら、よし、今日のランダム質問。みんなは朝と夜、どっちが好き？"
+      },
+      {
+        "ind": "Aku sepertinya sudah bisa tebak jawabannya dari chat kalian Pelan-pelan saja, tidak perlu terburu-buru~ Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "チャットを見たら、なんとなく答えが予想できそうやろ～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0021",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Malam itu memang enak buat berbincang ya... suasananya lebih tenang.",
+        "jp": "うーん…夜っておしゃべりするのにいいよね…雰囲気がもっと落ち着いてる。"
+      },
+      {
+        "ind": "Apalagi kalau sambil denger musik pelan Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "それに静かな音楽を聴きながらだと最高やからね～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0022",
+    "segments": [
+      {
+        "ind": "Menarik juga... Kalau pagi, aku biasanya masih butuh waktu buat sadar sepenuhnya.",
+        "jp": "ふふ、朝は私、完全に目が覚めるまで少し時間が必要なの。"
+      },
+      {
+        "ind": "Jadi jangan kaget kalau aku masih ngomong setengah ngantuk Hm... lucu juga kalian ini.",
+        "jp": "だから半分寝ぼけながら話してても驚かないでねええやん～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0023",
+    "segments": [
+      {
+        "ind": "Ah, Kalian pernah punya lagu yang langsung membuat mood berubah?",
+        "jp": "さて～、みんな、聴くだけで気分が変わる曲ってある？"
+      },
+      {
+        "ind": "Aku suka lagu yang baru beberapa detik diputar aja sudah membuat semangat Kasumi suka suasana seperti ini.",
+        "jp": "私は数秒聴いただけで元気になれる曲が好きゆっくりしていき～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0024",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ Aku lihat ada yang minta rekomendasi lagu.",
+        "jp": "ふふ～、あ、曲のおすすめを聞いてる人がいるね。"
+      },
+      {
+        "ind": "Boleh sekali, tapi nanti jangan salahin aku kalau kalian malah ketagihan lagunya Tenang saja, kita nikmati perlahan~",
+        "jp": "もちろんいいよ。でもその曲にハマっても私のせいにしないでねやね～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0025",
+    "segments": [
+      {
+        "ind": "Ara ara~ Ngomong-ngomong soal makanan, kalian tadi sudah makan belum?",
+        "jp": "あら～、そういえば食べ物の話だけど、みんなもうご飯食べた？"
+      },
+      {
+        "ind": "Kalau belum, jangan hanya minum kopi terus ya. Nanti perut kalian protes Fufu~ jangan terlalu tegang.",
+        "jp": "まだならコーヒーだけで済ませないでね。お腹が怒っちゃうよやで～"
+      }
+    ],
+    "expression": "concerned"
+  },
+  {
+    "id": "b0026",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Aku jadi lapar karena kalian mulai bahas makanan di chat.",
+        "jp": "ほら、みんながチャットで食べ物の話をするから、私までお腹すいてきた。"
+      },
+      {
+        "ind": "Ini live apa sesi membuat lapar bersama sih? Hahaha Begitu lebih enak, kan?",
+        "jp": "これってライブじゃなくて、一緒にお腹を空かせる会なの？あははやろ～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0027",
+    "segments": [
+      {
+        "ind": "Fufu~ Ada yang bilang lagi makan sambil nonton. Enak sekali hidupnya~",
+        "jp": "うーん…見ながらご飯食べてる人がいるね。いい時間を過ごしてるな～"
+      },
+      {
+        "ind": "Aku jadi pengin ikut makan juga Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "私も一緒に食べたくなってきたやからね～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0028",
+    "segments": [
+      {
+        "ind": "Ara~ Kalau kalian lagi makan, coba jangan sampai ketawa karena chat aku ya.",
+        "jp": "ふふ、今ご飯を食べてる人は、私のせいで笑って吹き出さないでね。"
+      },
+      {
+        "ind": "Aku tidak mau jadi penyebab meja kalian berantakan Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "みんなのテーブルを大変なことにしたくないからええやん～"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0029",
+    "segments": [
+      {
+        "ind": "Hmm... Kalian yang lagi kerja, semangat ya. Jangan lupa istirahat sebentar-sebentar.",
+        "jp": "さて～、仕事中のみんな、頑張ってね。ちゃんと時々休憩してね。"
+      },
+      {
+        "ind": "Aku di sini bisa jadi teman kerja virtual kalian Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "私はここでみんなのバーチャル作業仲間になるよゆっくりしていき～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0030",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Yang lagi belajar juga semangat! Kalau mulai ngantuk, tarik napas dulu.",
+        "jp": "ふふ～、勉強中のみんなも頑張って！眠くなったらまず深呼吸してね。"
+      },
+      {
+        "ind": "Jangan sampai bukannya belajar malah bengong lihat live aku Hm... lucu juga kalian ini. Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "勉強するはずが、私のライブをぼーっと見るだけにならないでねやね～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0031",
+    "segments": [
+      {
+        "ind": "Menarik juga... ada yang bilang baru selesai kerja. Selamat ya, akhirnya bebas~",
+        "jp": "あら～、あ、仕事が終わったばかりの人がいるね。お疲れさま、やっと自由やね～"
+      },
+      {
+        "ind": "Sekarang waktunya santai dan nikmati live sebentar Kasumi suka suasana seperti ini.",
+        "jp": "今はゆっくりして、少しライブを楽しもうやで～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0032",
+    "segments": [
+      {
+        "ind": "Ah, Kalau hari kalian berat, tidak apa-apa kalau malam ini hanya mau diam dan nonton.",
+        "jp": "ほら、もし今日は大変な一日だったなら、今夜は黙って見てるだけでもいいんやで。"
+      },
+      {
+        "ind": "Ngtak semua waktu harus diisi dengan berbincang Tenang saja, kita nikmati perlahan~",
+        "jp": "いつも話さなきゃいけないわけじゃないからねやろ～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0033",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ Aku senang ada yang sering datang lagi ke live ini.",
+        "jp": "うーん…このライブに何度も来てくれる人がいるの、嬉しいな。"
+      },
+      {
+        "ind": "Rasanya seperti ketemu teman lama setiap kali mulai siaran Fufu~ jangan terlalu tegang.",
+        "jp": "配信を始めるたびに昔からの友達に会うみたいな感じやからね～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0034",
+    "segments": [
+      {
+        "ind": "Ara ara~ Tapi yang baru pertama kali datang juga spesial kok~",
+        "jp": "ふふ、でも初めて来てくれた人ももちろん特別やで～"
+      },
+      {
+        "ind": "Jangan merasa jadi orang luar. Sekarang kalian sudah masuk sini Begitu lebih enak, kan?",
+        "jp": "仲間外れだなんて思わないで。もうここに来てくれたんだからねええやん～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0035",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Aku kadang suka lupa waktu kalau lagi berbincang sama kalian.",
+        "jp": "さて～、みんなと話してると、たまに時間を忘れちゃうんだ。"
+      },
+      {
+        "ind": "Tahu-tahu sudah lama sekali kita di sini Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "気づいたらすごく長い時間ここにいるんやでねゆっくりしていき～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0036",
+    "segments": [
+      {
+        "ind": "Fufu~ sudah ada yang ingetin waktu. Terima kasih ya~",
+        "jp": "ふふ～、わあ、時間を教えてくれる人がいる。ありがとう～"
+      },
+      {
+        "ind": "Aku memang gampang kebawa suasana kalau live Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "私、ライブだと本当に雰囲気に夢中になっちゃうやね～"
+      }
+    ],
+    "expression": "grateful"
+  },
+  {
+    "id": "b0037",
+    "segments": [
+      {
+        "ind": "Ara~ Kalian suka kalau aku baca nama kalian satu-satu?",
+        "jp": "あら～、みんな、私が一人ずつ名前を読んだら嬉しい？"
+      },
+      {
+        "ind": "Kalau chat-nya tidak terlalu cepat, aku coba baca sebanyak mungkin Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "チャットが速すぎなければ、できるだけたくさん読むねやで～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0038",
+    "segments": [
+      {
+        "ind": "Hmm... Kalau aku salah baca nama, maaf ya... kadang hurufnya kecil sekali.",
+        "jp": "ほら、名前を読み間違えたらごめんね…文字が小さくて見えないことがあるの。"
+      },
+      {
+        "ind": "Jangan langsung kabur karena aku salah sebut ya Hm... lucu juga kalian ini.",
+        "jp": "読み間違えたくらいで逃げないでねやろ～"
+      }
+    ],
+    "expression": "blush"
+  },
+  {
+    "id": "b0039",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Aku baru sadar satu hal: chat kalian punya energi sendiri.",
+        "jp": "うーん…今気づいたんだけど、みんなのチャットって独特のエネルギーがあるね。"
+      },
+      {
+        "ind": "Kadang tenang, kadang tiba-tiba chaos dalam tiga detik Kasumi suka suasana seperti ini.",
+        "jp": "時々静かなのに、三秒で急にカオスになるんやでねやからね～"
+      }
+    ],
+    "expression": "amused"
+  },
+  {
+    "id": "b0040",
+    "segments": [
+      {
+        "ind": "Menarik juga... Nah, ini dia momen ketika chat mulai chaos~",
+        "jp": "ふふ、ほら、チャットがカオスになり始めたよ～"
+      },
+      {
+        "ind": "Aku belum tahu harus ikut panik atau hanya ketawa Tenang saja, kita nikmati perlahan~ Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "私も慌てるべきなのか、笑えばいいのか分からないよええやん～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0041",
+    "segments": [
+      {
+        "ind": "Ah, Kalian kalau lagi bingung biasanya ngomong apa? Aku sering bilang 'hmm...' dulu.",
+        "jp": "さて～、みんな困ったときって何て言う？私はよく最初に「うーん…」って言うの。"
+      },
+      {
+        "ind": "Itu bukan berarti aku punya jawaban ya. Kadang hanya buffering Fufu~ jangan terlalu tegang.",
+        "jp": "答えを知ってるって意味じゃないよ。たまにただ読み込み中なだけゆっくりしていき～"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0042",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ Aku suka pertanyaan random. Kadang justru dari situ obrolannya jadi seru.",
+        "jp": "ふふ～、ランダムな質問って好き。そこから話が面白くなることも多いから。"
+      },
+      {
+        "ind": "Jadi kalau kepikiran sesuatu, langsung lempar ke chat Begitu lebih enak, kan?",
+        "jp": "何か思いついたら、そのままチャットに投げてねやね～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0043",
+    "segments": [
+      {
+        "ind": "Ara ara~ Tapi kalau pertanyaannya terlalu aneh, aku berhak mikir dulu ya~",
+        "jp": "あら～、でも質問があまりにも変だったら、考える時間をもらうね～"
+      },
+      {
+        "ind": "Aku manusia biasa, bukan mesin pencari berjalan Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "私は普通の人だから、歩く検索エンジンじゃないよやで～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0044",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Kalian lebih suka live yang ramai atau suasana tenang seperti ini?",
+        "jp": "ほら、みんなは賑やかなライブと、こういう静かな雰囲気、どっちが好き？"
+      },
+      {
+        "ind": "Aku pribadi suka dua-duanya, tergantung mood Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "私はどっちも好き。その日の気分次第かなぁやろ～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0045",
+    "segments": [
+      {
+        "ind": "Fufu~ Kalau lagi heboh, aku bisa ikut heboh kok~",
+        "jp": "うーん…盛り上がってるときは、私も一緒に盛り上がれるよ～"
+      },
+      {
+        "ind": "Tapi kalau suasananya tenang, berbincang pelan juga enak Jangan membuat Kasumi kehilangan fokus, ya~ Kasumi akan ingat kalau ada yang pergi tanpa pamit.",
+        "jp": "でも静かな雰囲気なら、ゆっくり話すのもいいよねやからね～ 勝手にいなくなったら、寂しいやん？"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0046",
+    "segments": [
+      {
+        "ind": "Ara~ Aku suka momen ketika semua orang tiba-tiba bahas satu topik yang sama.",
+        "jp": "ふふ、みんなが突然同じ話題で盛り上がる瞬間って好き。"
+      },
+      {
+        "ind": "Rasanya seperti obrolan besar di satu ruangan Hm... lucu juga kalian ini.",
+        "jp": "大きな部屋でみんなが話してるみたいな感じがするええやん～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0047",
+    "segments": [
+      {
+        "ind": "Hmm... Ada yang tadi datang, pergi, lalu balik lagi? Welcome back~",
+        "jp": "さて～、さっき来て、いったん離れて、また戻ってきた人いる？おかえり～"
+      },
+      {
+        "ind": "Aku tidak tahu kalian ke mana, tapi senang lihat kalian balik Kasumi suka suasana seperti ini.",
+        "jp": "どこへ行ってたかは分からないけど、戻ってきてくれて嬉しいよゆっくりしていき～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0048",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Kalau koneksi kalian sempat putus, jangan panik ya. Kalau bisa balik lagi, masuk aja.",
+        "jp": "ふふ～、接続が切れちゃっても慌てないでね。戻れるならまた入ってきてね。"
+      },
+      {
+        "ind": "Aku anggap kalian hanya teleport sebentar Tenang saja, kita nikmati perlahan~",
+        "jp": "ちょっとだけテレポートしてたってことにするよやね～"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0049",
+    "segments": [
+      {
+        "ind": "Menarik juga... Kadang internet punya timing yang lebih dramatis daripada cerita.",
+        "jp": "あら～、時々インターネットって、物語よりドラマチックなタイミングで切れるよね。"
+      },
+      {
+        "ind": "Baru seru-serunya berbincang, eh... buffering Fufu~ jangan terlalu tegang.",
+        "jp": "話が盛り上がった瞬間に、はい…読み込み中やで～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0050",
+    "segments": [
+      {
+        "ind": "Ah, Aku mau tahu, kalau kalian bisa kasih aku satu skill baru, kalian mau ngajarin apa?",
+        "jp": "ほら、もしみんなが私に新しいスキルを一つ教えられるなら、何を教えたい？"
+      },
+      {
+        "ind": "Jangan yang terlalu susah ya... aku masih punya harga diri Begitu lebih enak, kan? Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "あまり難しいのはやめてね…私にもプライドがあるからやろ～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0051",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ Ada yang jago masak di sini? Aku serius penasaran.",
+        "jp": "うーん…ここに料理が得意な人いる？本当に気になる。"
+      },
+      {
+        "ind": "Kalau kalian punya satu menu andalan, kasih tahu aku Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "得意料理が一つあるなら教えてねやからね～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0052",
+    "segments": [
+      {
+        "ind": "Ara ara~ Ada juga yang jago gambar? Wah, aku iri sama orang yang tangannya kreatif.",
+        "jp": "ふふ、絵が上手な人もいる？わあ、手先が器用な人って羨ましいな。"
+      },
+      {
+        "ind": "Aku kadang punya ide bagus, tapi hasil gambarnya... ya... jangan dibahas Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "私もたまにいいアイデアはあるけど、絵にすると…うん…触れないでええやん～"
+      }
+    ],
+    "expression": "blush"
+  },
+  {
+    "id": "b0053",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Kalian punya hobi yang kelihatannya sepele tapi membuat bahagia?",
+        "jp": "さて～、みんな、地味だけど幸せになれる趣味ってある？"
+      },
+      {
+        "ind": "Aku suka hal-hal kecil yang bisa membuat mood naik tanpa alasan jelas Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "私は理由もなく気分が上がる小さなことが好きゆっくりしていき～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0054",
+    "segments": [
+      {
+        "ind": "Fufu~ Misalnya lihat langit bagus, nemu makanan enak, atau dapat chat yang membuat senyum.",
+        "jp": "ふふ～、例えば綺麗な空を見たり、おいしいものを見つけたり、笑顔になるコメントをもらったり。"
+      },
+      {
+        "ind": "Sederhana, tapi lumayan membuat hari terasa lebih baik Hm... lucu juga kalian ini.",
+        "jp": "シンプルだけど、一日がちょっと良く感じるんやでねやね～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0055",
+    "segments": [
+      {
+        "ind": "Ara~ Ada yang bilang hari ini lagi tidak mood.",
+        "jp": "あら～、あれ？今日はあまり気分が乗らないって人がいるね。"
+      },
+      {
+        "ind": "Ngtak apa-apa. Kamu tidak harus pura-pura ceria di sini Kasumi suka suasana seperti ini.",
+        "jp": "大丈夫やで。ここで無理に明るくする必要はないからねやで～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0056",
+    "segments": [
+      {
+        "ind": "Hmm... Kalau live ini bisa jadi tempat istirahat sebentar, aku sudah senang.",
+        "jp": "ほら、このライブが少し休める場所になれたら、それだけで嬉しいよ。"
+      },
+      {
+        "ind": "Ngtak perlu melakukan apa-apa. Temenin aku aja sudah cukup Tenang saja, kita nikmati perlahan~",
+        "jp": "何もしなくていいよ。私と一緒にいるだけで十分だからやろ～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0057",
+    "segments": [
+      {
+        "ind": "Begitu ya~ jangan pada ngantuk dulu ya. Aku belum selesai cerita~",
+        "jp": "うーん…ねえ、まだ眠くならないでね。私はまだ話し終わってないよ～"
+      },
+      {
+        "ind": "Kalau ada yang ketiduran, aku anggap itu karena suaraku terlalu menenangkan Fufu~ jangan terlalu tegang.",
+        "jp": "寝ちゃった人がいたら、私の声が落ち着きすぎたってことにするねやからね～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0058",
+    "segments": [
+      {
+        "ind": "Menarik juga... Tapi kalau memang sudah malam dan kalian harus tidur, tidur yang cukup ya.",
+        "jp": "ふふ、でも本当に夜遅くて寝る時間なら、ちゃんと休んでね。"
+      },
+      {
+        "ind": "Aku tidak mau kalian besok bangun seperti zombie Begitu lebih enak, kan?",
+        "jp": "明日ゾンビみたいに起きてほしくないからねええやん～"
+      }
+    ],
+    "expression": "concerned"
+  },
+  {
+    "id": "b0059",
+    "segments": [
+      {
+        "ind": "Ah, Ada yang nonton dari tempat yang jauh? Aku penasaran kalian nonton dari mana.",
+        "jp": "さて～、遠いところから見てる人いる？どこから見てるのか気になるな。"
+      },
+      {
+        "ind": "Tapi jangan kasih alamat lengkap ya, cukup kota atau negaranya saja Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "でも詳しい住所は言わないでね。町や国くらいで十分やでゆっくりしていき～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0060",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ Lucu ya, kita bisa berbincang meskipun mungkin jaraknya jauh sekali.",
+        "jp": "ふふ～、面白いよね。もしかしたらすごく遠くにいても、こうして話せるんだもん。"
+      },
+      {
+        "ind": "Teknologi kadang keren juga Pelan-pelan saja, tidak perlu terburu-buru~ Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "テクノロジーって時々すごいよねやね～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0061",
+    "segments": [
+      {
+        "ind": "Ara ara~ Kalau ada yang nonton dari negara lain, ajarin aku satu kata dari bahasa kalian dong~",
+        "jp": "あら～、海外から見てる人がいたら、みんなの言葉を一つ教えて～"
+      },
+      {
+        "ind": "Aku mau coba ucapkan, tapi jangan ketawa kalau aksenku aneh Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "言ってみたいけど、発音が変でも笑わないでねやで～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0062",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... aku baru sadar pengucapanku tadi pasti aneh sekali.",
+        "jp": "ほら、ああ、さっきの発音、絶対すごく変だったよね。"
+      },
+      {
+        "ind": "aku latihan lagi nanti. Pelan-pelan Hm... lucu juga kalian ini.",
+        "jp": "よし、また練習するね。ゆっくり頑張ろうやろ～"
+      }
+    ],
+    "expression": "blush"
+  },
+  {
+    "id": "b0063",
+    "segments": [
+      {
+        "ind": "Fufu~ Kalian suka kalau aku tiba-tiba bahas topik tidak jelas?",
+        "jp": "うーん…私が急に脈絡のない話を始めるの、みんな好き？"
+      },
+      {
+        "ind": "Karena jujur, otakku memang sering lompat-lompat begini Kasumi suka suasana seperti ini.",
+        "jp": "正直、私の頭って本当によく話題が飛ぶんやでねやからね～"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0064",
+    "segments": [
+      {
+        "ind": "Ara~ Tadi kita ngomongin makanan, terus sekarang aku malah mikirin cuaca.",
+        "jp": "ふふ、さっきまで食べ物の話だったのに、今は天気のこと考えてる。"
+      },
+      {
+        "ind": "Begitulah kalau berbincang santai sama aku. Random tapi jalan terus Tenang saja, kita nikmati perlahan~",
+        "jp": "私との雑談ってこんな感じ。ランダムだけど止まらないよええやん～"
+      }
+    ],
+    "expression": "amused"
+  },
+  {
+    "id": "b0065",
+    "segments": [
+      {
+        "ind": "Hmm... Kalau kalian bisa pilih cuaca untuk live hari ini, mau hujan atau cerah?",
+        "jp": "さて～、今日のライブのために天気を選べるなら、雨と晴れどっちがいい？"
+      },
+      {
+        "ind": "Aku sepertinya pilih hujan kalau bisa sambil denger suara rintik Fufu~ jangan terlalu tegang.",
+        "jp": "私は雨かなぁ。雨音を聞きながらなら最高そうゆっくりしていき～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0066",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Hujan itu enak buat berbincang lama-lama.",
+        "jp": "ふふ～、雨の日って、長くおしゃべりするのにいいよね。"
+      },
+      {
+        "ind": "Tapi kalau kalian harus keluar rumah, semoga tidak kehujanan Begitu lebih enak, kan?",
+        "jp": "でも外に出る人は、濡れないといいねやね～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0067",
+    "segments": [
+      {
+        "ind": "Menarik juga... Kalian kalau dapat waktu kosong satu hari penuh biasanya ngapain?",
+        "jp": "あら～、丸一日自由な時間があったら、みんなは何する？"
+      },
+      {
+        "ind": "Tidur seharian juga jawaban yang valid kok Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "一日中寝るって答えも全然ありやでやで～"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0068",
+    "segments": [
+      {
+        "ind": "Ah, Aku curiga banyak dari kalian sebenarnya pilih rebahan.",
+        "jp": "ほら、実はみんな、ゴロゴロするって答える人が多い気がする。"
+      },
+      {
+        "ind": "Jangan malu. Rebahan itu juga sebuah seni Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "恥ずかしがらないで。ゴロゴロするのも一つの芸術だからやろ～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0069",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ ada yang bilang dia sedang beberes sambil nonton.",
+        "jp": "うーん…あ、片付けしながら見てる人がいるね。"
+      },
+      {
+        "ind": "produktif sekali. Aku jadi merasa harus ikut rajin juga Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "わあ、すごく生産的やね。私も頑張らなきゃって思うよやからね～"
+      }
+    ],
+    "expression": "impressed"
+  },
+  {
+    "id": "b0070",
+    "segments": [
+      {
+        "ind": "Ara ara~ Tapi jangan sampai malah berhenti beberes karena aku ya~",
+        "jp": "ふふ、でも私のせいで片付けを止めちゃだめやで～"
+      },
+      {
+        "ind": "Aku mau jadi teman kerja, bukan pengganggu kerja Hm... lucu juga kalian ini. Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "私は作業仲間になりたいのであって、邪魔したいわけじゃないからねええやん～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0071",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Aku lihat ada yang hanya kirim emoji dari tadi.",
+        "jp": "さて～、ずっと絵文字だけ送ってる人がいるね。"
+      },
+      {
+        "ind": "Aku paham kok. Kadang satu emoji memang sudah cukup buat mewakili perasaan Kasumi suka suasana seperti ini.",
+        "jp": "分かるよ。一つの絵文字だけで気持ちを表せることもあるからねゆっくりしていき～"
+      }
+    ],
+    "expression": "amused"
+  },
+  {
+    "id": "b0072",
+    "segments": [
+      {
+        "ind": "Fufu~ Tapi sekarang aku penasaran... emoji favorit kalian apa?",
+        "jp": "ふふ～、でも今度は気になるな…みんなの好きな絵文字は何？"
+      },
+      {
+        "ind": "Jangan bilang semuanya punya satu emoji yang selalu dipakai Tenang saja, kita nikmati perlahan~",
+        "jp": "まさかみんな、いつも使う絵文字が一つあるんじゃないよねやね～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0073",
+    "segments": [
+      {
+        "ind": "Ara~ Aku punya kebiasaan kalau chat: kadang baca pesan dua kali sebelum jawab.",
+        "jp": "あら～、私、チャットするときの癖があって、返事する前にメッセージを二回読むことがあるの。"
+      },
+      {
+        "ind": "Takut salah nangkep maksud orang Fufu~ jangan terlalu tegang.",
+        "jp": "相手の意図を勘違いしたくないからねやで～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0074",
+    "segments": [
+      {
+        "ind": "Hmm... Kalau aku salah paham, langsung koreksi aja ya.",
+        "jp": "ほら、もし私が勘違いしたら、すぐ教えてね。"
+      },
+      {
+        "ind": "Aku lebih suka diluruskan daripada terus salah ngomong Begitu lebih enak, kan?",
+        "jp": "間違ったまま話し続けるより、教えてもらったほうが嬉しいよやろ～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0075",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Kalian pernah tidak salah kirim chat ke orang yang salah?",
+        "jp": "うーん…みんな、間違えて別の人にメッセージ送ったことない？"
+      },
+      {
+        "ind": "Aku rasa itu salah satu pengalaman paling membuat jantung berhenti sebentar Kasumi dengarkan baik-baik, jadi ceritakan saja. Kasumi akan ingat kalau ada yang pergi tanpa pamit.",
+        "jp": "あれって心臓が一瞬止まりそうになる体験だと思うやからね～ 勝手にいなくなったら、寂しいやん？"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0076",
+    "segments": [
+      {
+        "ind": "Menarik juga... Kalau pernah, aku tidak akan minta ceritanya kalau terlalu memalukan kok~",
+        "jp": "ふふ、もし経験があっても、恥ずかしすぎるなら無理に話さなくていいよ～"
+      },
+      {
+        "ind": "Tapi kalau mau cerita, aku siap dengar. Hehe Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "でも話したいなら、ちゃんと聞くよ。えへへええやん～"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0077",
+    "segments": [
+      {
+        "ind": "Ah, Aku suka ketika chat mulai saling jawab tanpa harus aku arahkan.",
+        "jp": "さて～、私が話題を振らなくても、みんな同士で会話が始まるの好き。"
+      },
+      {
+        "ind": "Berarti suasananya sudah hidup sendiri Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "それだけで雰囲気が自然に生きてるって感じがするゆっくりしていき～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0078",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ Nah, kalau sudah begini aku bisa duduk santai sambil baca kalian berbincang.",
+        "jp": "ふふ～、こうなったら私は座って、みんなの会話をゆっくり読めるね。"
+      },
+      {
+        "ind": "Tapi jangan lupa ajak aku kalau ada topik seru Hm... lucu juga kalian ini.",
+        "jp": "でも面白い話題なら私も仲間に入れてねやね～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0079",
+    "segments": [
+      {
+        "ind": "Ara ara~ Ada yang bilang dia pemalu kalau chat. Ngtak apa-apa kok.",
+        "jp": "あら～、チャットするのが恥ずかしいって人がいるね。大丈夫やで。"
+      },
+      {
+        "ind": "Kamu tidak harus banyak bicara supaya dianggap bagian dari live ini Kasumi suka suasana seperti ini.",
+        "jp": "このライブの一員になるために、たくさん話す必要はないからねやで～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0080",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Satu komentar pendek pun tetap aku anggap sebagai sapaan.",
+        "jp": "ほら、短いコメント一つでも、ちゃんと挨拶として受け取ってるよ。"
+      },
+      {
+        "ind": "Jadi kalau suatu saat mau bilang halo, tinggal bilang aja Tenang saja, kita nikmati perlahan~ Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "だからいつか「こんにちは」って言いたくなったら、気軽に言ってねやろ～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0081",
+    "segments": [
+      {
+        "ind": "Fufu~ Aku penasaran, kalian lebih suka dipanggil nama atau nickname?",
+        "jp": "うーん…みんなは名前で呼ばれるのと、ニックネームで呼ばれるの、どっちが好き？"
+      },
+      {
+        "ind": "Aku bisa menyesuaikan kalau kalian punya panggilan favorit Fufu~ jangan terlalu tegang.",
+        "jp": "好きな呼び方があるなら、それに合わせるよやからね～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0082",
+    "segments": [
+      {
+        "ind": "Ara~ Kalau punya nickname aneh, justru biasanya lebih gampang diingat~",
+        "jp": "ふふ、変わったニックネームのほうが、逆に覚えやすかったりするよね～"
+      },
+      {
+        "ind": "Aku sudah sering lihat nama yang membuat aku mikir dua kali Begitu lebih enak, kan?",
+        "jp": "私も二度見しちゃうような名前をよく見かけるよええやん～"
+      }
+    ],
+    "expression": "amused"
+  },
+  {
+    "id": "b0083",
+    "segments": [
+      {
+        "ind": "Hmm... Aku mau kasih tantangan kecil: deskripsikan mood kalian hari ini dengan satu kata.",
+        "jp": "さて～、ちょっとした挑戦。今日の気分を一言で表してみて。"
+      },
+      {
+        "ind": "Nanti aku coba tebak cerita di balik kata itu Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "その言葉の裏にある話を私が想像してみるねゆっくりしていき～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0084",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Kalau jawabannya 'ngantuk', aku sudah bisa tebak ceritanya.",
+        "jp": "ふふ～、答えが「眠い」なら、もうだいたい想像できるよ。"
+      },
+      {
+        "ind": "Kalian pasti kurang tidur lagi Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "また寝不足なんでしょやね～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0085",
+    "segments": [
+      {
+        "ind": "Menarik juga... Kalau jawabannya 'bahagia', aku ikut senang.",
+        "jp": "あら～、「幸せ」って答えなら、私も嬉しいな。"
+      },
+      {
+        "ind": "Semoga alasannya bagus dan hari kalian terus membaik Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "その理由が素敵なもので、今日がもっと良くなるといいねやで～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0086",
+    "segments": [
+      {
+        "ind": "Ah, Kalau jawabannya 'capek', sini istirahat dulu sebentar.",
+        "jp": "ほら、「疲れた」って答えなら、ここで少し休んでいって。"
+      },
+      {
+        "ind": "Ngtak perlu memaksakan diri terus-terusan Hm... lucu juga kalian ini.",
+        "jp": "ずっと無理をし続けなくていいからねやろ～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0087",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ kalian pernah ketemu orang yang baru kenal tapi langsung nyambung?",
+        "jp": "うーん…ねえ、初対面なのにすぐ話が合った人っている？"
+      },
+      {
+        "ind": "Rasanya langka sekali, tapi kalau ketemu biasanya seru Kasumi suka suasana seperti ini.",
+        "jp": "珍しいけど、そういう人に会うとすごく楽しいよねやからね～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0088",
+    "segments": [
+      {
+        "ind": "Ara ara~ Menurutku berbincang itu bukan soal harus selalu punya topik.",
+        "jp": "ふふ、私は、おしゃべりっていつも話題が必要なものじゃないと思う。"
+      },
+      {
+        "ind": "Kadang diam sebentar pun tetap nyaman kalau sama orang yang tepat Tenang saja, kita nikmati perlahan~",
+        "jp": "時には、相手が合っていれば少し黙っていても心地いいからねええやん～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0089",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Makanya aku suka live yang tidak terlalu dipaksakan.",
+        "jp": "さて～、だから私は、無理に盛り上げようとしないライブが好き。"
+      },
+      {
+        "ind": "Kita biarkan obrolannya mengalir sendiri Fufu~ jangan terlalu tegang.",
+        "jp": "会話が自然に流れていくのに任せようゆっくりしていき～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0090",
+    "segments": [
+      {
+        "ind": "Fufu~ ternyata sudah banyak sekali yang ikut berbincang.",
+        "jp": "ふふ～、わあ、いつの間にかたくさんの人が話してくれてるね。"
+      },
+      {
+        "ind": "Terima kasih sudah membuat live ini terasa hidup Begitu lebih enak, kan? Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "このライブを賑やかにしてくれてありがとうやね～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "grateful"
+  },
+  {
+    "id": "b0091",
+    "segments": [
+      {
+        "ind": "Ara~ Kalau kalian punya cerita lucu hari ini, aku mau dengar.",
+        "jp": "あら～、今日面白いことがあった人、話してほしいな。"
+      },
+      {
+        "ind": "Cerita receh juga boleh. Aku tidak pilih-pilih Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "くだらない話でも大歓迎。私は気にしないよやで～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0092",
+    "segments": [
+      {
+        "ind": "Hmm... Ada yang hari ini melakukan sesuatu untuk pertama kalinya?",
+        "jp": "ほら、今日、初めて何かをした人いる？"
+      },
+      {
+        "ind": "Sekecil apa pun tetap dihitung. Pengalaman pertama tetap spesial Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "どんなに小さなことでも数えていいよ。初めての経験って特別だからねやろ～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0093",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Aku suka dengar orang cerita tentang hal baru yang mereka coba.",
+        "jp": "うーん…みんなが新しく挑戦したことを話してくれるの、好きだな。"
+      },
+      {
+        "ind": "Kadang membuat aku ikut ingin mencoba juga Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "聞いてると私までやってみたくなることがあるやからね～"
+      }
+    ],
+    "expression": "focused"
+  },
+  {
+    "id": "b0094",
+    "segments": [
+      {
+        "ind": "Menarik juga... Kalau gagal saat mencoba sesuatu, jangan langsung menganggap semuanya sia-sia.",
+        "jp": "ふふ、何かに挑戦して失敗しても、すぐに全部無駄だったと思わないでね。"
+      },
+      {
+        "ind": "Setidaknya sekarang kalian tahu satu cara yang tidak berhasil Hm... lucu juga kalian ini.",
+        "jp": "少なくとも、うまくいかない方法を一つ知れたんだからええやん～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0095",
+    "segments": [
+      {
+        "ind": "Ah, Aku ngomong serius sebentar ya... kalian sudah melakukan yang terbaik hari ini.",
+        "jp": "さて～、ちょっと真面目な話をするね…みんな今日はよく頑張ったよ。"
+      },
+      {
+        "ind": "Kalau belum merasa cukup, besok masih ada kesempatan lagi Kasumi suka suasana seperti ini.",
+        "jp": "まだ足りないと思っても、明日またチャンスがあるからねゆっくりしていき～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0096",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ cukup seriusnya. Sekarang balik berbincang random lagi~",
+        "jp": "ふふ～、よし、真面目な話はここまで。今度はまたランダム雑談に戻ろう～"
+      },
+      {
+        "ind": "Aku tidak kuat terlalu lama jadi bijaksana, hehe Tenang saja, kita nikmati perlahan~",
+        "jp": "私、そんなに長く賢そうにしてられないよ。えへへやね～"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0097",
+    "segments": [
+      {
+        "ind": "Ara ara~ Kalian kalau lagi grogi biasanya ngapain?",
+        "jp": "あら～、みんな緊張したときって何する？"
+      },
+      {
+        "ind": "Aku biasanya tarik napas dan pura-pura semuanya baik-baik saja Fufu~ jangan terlalu tegang.",
+        "jp": "私は深呼吸して、何も問題ないふりをするかなやで～"
+      }
+    ],
+    "expression": "blush"
+  },
+  {
+    "id": "b0098",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Padahal di dalam kepala sudah: 'AAAAA gimana ini?!'",
+        "jp": "ほら、でも頭の中ではもう「どうしよう！？」ってなってるんやでね。"
+      },
+      {
+        "ind": "Jangan bilang kalian juga begitu ya Begitu lebih enak, kan?",
+        "jp": "みんなも同じだったりしないよねやろ～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0099",
+    "segments": [
+      {
+        "ind": "Fufu~ Kadang aku masih grogi kalau chat tiba-tiba ramai sekali.",
+        "jp": "うーん…チャットが急にすごく賑やかになると、私もまだ緊張することがあるの。"
+      },
+      {
+        "ind": "Tapi setelah beberapa menit biasanya sudah nyaman lagi Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "でも数分すると、だいたいまた慣れてくるよやからね～"
+      }
+    ],
+    "expression": "blush"
+  },
+  {
+    "id": "b0100",
+    "segments": [
+      {
+        "ind": "Ara~ Yang penting jangan membuat aku kaget dengan spam mendadak ya~",
+        "jp": "ふふ、だから突然の大量コメントで私をびっくりさせないでね～"
+      },
+      {
+        "ind": "Atau kalau mau, kasih aba-aba dulu. Hehe Pelan-pelan saja, tidak perlu terburu-buru~ Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "どうしてもやるなら、先に合図してね。えへへええやん～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0101",
+    "segments": [
+      {
+        "ind": "Hmm... Aku suka kalau kalian kasih feedback tentang live ini.",
+        "jp": "さて～、このライブについてみんなが感想をくれるの、好きやで。"
+      },
+      {
+        "ind": "Mau bilang bagian mana yang seru atau kurang seru juga boleh Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "どこが楽しかったか、どこが物足りなかったかも教えてねゆっくりしていき～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0102",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Aku memang tidak bisa menjamin semuanya sempurna.",
+        "jp": "ふふ～、全部を完璧にできるとは言えないけど、"
+      },
+      {
+        "ind": "Tapi aku bisa terus belajar dari kalian Hm... lucu juga kalian ini.",
+        "jp": "みんなから学びながら、少しずつ良くしていくことはできるよやね～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0103",
+    "segments": [
+      {
+        "ind": "Menarik juga... Kalau suatu saat live terasa sepi, jangan langsung panik.",
+        "jp": "あら～、もしある日ライブが静かでも、すぐに慌てないでね。"
+      },
+      {
+        "ind": "Kita tetap bisa berbincang walaupun hanya beberapa orang Kasumi suka suasana seperti ini.",
+        "jp": "少人数でも、ちゃんとおしゃべりできるからやで～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0104",
+    "segments": [
+      {
+        "ind": "Ah, Buatku, jumlah orang bukan satu-satunya yang membuat live terasa ramai.",
+        "jp": "ほら、私にとって、人数だけがライブを賑やかにするわけじゃないんだ。"
+      },
+      {
+        "ind": "Satu komentar yang tulus juga bisa membuat suasana berubah Tenang saja, kita nikmati perlahan~",
+        "jp": "心のこもった一つのコメントだけでも、雰囲気は変わるからねやろ～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0105",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ kalian jangan hanya dengerin aku terus. Saling berbincang juga boleh~",
+        "jp": "うーん…ねえ、私の話だけを聞かなくてもいいよ。みんな同士で話しても大丈夫～"
+      },
+      {
+        "ind": "Anggap saja ini ruang nongkrong bersama Fufu~ jangan terlalu tegang. Kasumi akan ingat kalau ada yang pergi tanpa pamit.",
+        "jp": "ここはみんなで集まる場所だと思ってねやからね～ 勝手にいなくなったら、寂しいやん？"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0106",
+    "segments": [
+      {
+        "ind": "Ara ara~ Tapi kalau obrolannya mulai terlalu cepat, aku mungkin hanya bisa jadi penonton.",
+        "jp": "ふふ、でも会話が速すぎると、私は見てるだけになっちゃうかも。"
+      },
+      {
+        "ind": "Mataku hanya dua, chat kalian satu dunia Begitu lebih enak, kan?",
+        "jp": "私の目は二つしかないのに、みんなのチャットは一つの世界みたいなんだもんええやん～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0107",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Kalian pernah punya inside joke yang hanya dipahami teman dekat?",
+        "jp": "さて～、親しい友達にしか通じない内輪ネタって持ってる？"
+      },
+      {
+        "ind": "Kadang inside joke justru membuat hubungan jadi terasa dekat Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "内輪ネタって、距離を近く感じさせてくれることがあるよねゆっくりしていき～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0108",
+    "segments": [
+      {
+        "ind": "Fufu~ Kalau di live ini nanti muncul inside joke sendiri, aku bakal senang sih.",
+        "jp": "ふふ～、このライブにもいつか独自の内輪ネタができたら、私は嬉しいな。"
+      },
+      {
+        "ind": "Asal jangan terlalu rumit sampai aku sendiri tidak ngerti Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "でも私自身が分からなくなるほど複雑なのはやめてねやね～"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0109",
+    "segments": [
+      {
+        "ind": "Ara~ Aku penasaran, kalian punya panggilan khusus buat komunitas ini tidak?",
+        "jp": "あら～、みんな、このコミュニティに特別な呼び方ってある？"
+      },
+      {
+        "ind": "Kalau belum ada, mungkin nanti kita bisa cari yang cocok Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "まだなければ、いつか似合う名前を考えてみようやで～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0110",
+    "segments": [
+      {
+        "ind": "Hmm... Nama yang bagus itu susah lho. Harus gampang diingat tapi tidak pasaran.",
+        "jp": "ほら、いい名前って難しいよね。覚えやすくて、ありきたりじゃない名前じゃないと。"
+      },
+      {
+        "ind": "Aku bisa habiskan satu jam hanya buat mikirin nama Hm... lucu juga kalian ini. Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "名前を考えるだけで一時間使っちゃいそうやろ～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "amused"
+  },
+  {
+    "id": "b0111",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Kalau kalian punya ide, tulis aja. Aku bakal baca yang masuk akal dulu~",
+        "jp": "うーん…アイデアがあるなら書いてね。まずは現実的なものから読むよ～"
+      },
+      {
+        "ind": "Yang terlalu absurd mungkin aku simpan buat bahan bercanda Kasumi suka suasana seperti ini.",
+        "jp": "あまりにも absurd なものは、冗談のネタとして取っておくねやからね～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0112",
+    "segments": [
+      {
+        "ind": "Menarik juga... makin lama makin banyak topik yang muncul.",
+        "jp": "ふふ、わあ、時間が経つほど話題が増えていくね。"
+      },
+      {
+        "ind": "Ini yang aku suka dari live. Kita tidak pernah benar-benar tahu obrolannya bakal ke mana Tenang saja, kita nikmati perlahan~",
+        "jp": "これがライブの好きなところ。会話がどこへ行くか、本当に分からないんやでねええやん～"
+      }
+    ],
+    "expression": "excited"
+  },
+  {
+    "id": "b0113",
+    "segments": [
+      {
+        "ind": "Ah, Tapi justru itu yang membuat seru.",
+        "jp": "さて～、でも、だからこそ楽しいんやでね。"
+      },
+      {
+        "ind": "Kalau semuanya sudah ditentukan dari awal, rasanya beda Fufu~ jangan terlalu tegang.",
+        "jp": "全部を最初から決めていたら、また違う感じになるからゆっくりしていき～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0114",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ Kalau aku tiba-tiba punya ide baru di tengah live, aku biasanya langsung ngomong.",
+        "jp": "ふふ～、ライブ中に新しいアイデアを思いついたら、私はだいたいすぐ話しちゃう。"
+      },
+      {
+        "ind": "Kadang bagus, kadang... ya ampun, kenapa aku ngomong begitu Begitu lebih enak, kan?",
+        "jp": "うまくいく時もあるけど、時々は…なんでこんなこと言ったの～ってなるやね～"
+      }
+    ],
+    "expression": "blush"
+  },
+  {
+    "id": "b0115",
+    "segments": [
+      {
+        "ind": "Ara ara~ Ada yang pernah ngomong sesuatu lalu langsung menyesal?",
+        "jp": "あら～、何か言った直後に後悔したことある？"
+      },
+      {
+        "ind": "Tenang, aku juga sering begitu. Kita satu tim Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "大丈夫、私もよくあるよ。同じチームやねやで～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0116",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Aku paling suka ketika kita bisa ketawa bareng tanpa alasan yang terlalu penting.",
+        "jp": "ほら、私は、特別な理由もなく一緒に笑える瞬間が一番好き。"
+      },
+      {
+        "ind": "Hal kecil seperti itu kadang justru paling diingat Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "そういう小さなことのほうが、意外と一番記憶に残るんやでねやろ～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0117",
+    "segments": [
+      {
+        "ind": "Fufu~ Kalian kalau lihat aku ketawa sendiri jangan heran ya.",
+        "jp": "うーん…私が一人で笑ってても驚かないでね。"
+      },
+      {
+        "ind": "Kadang aku baru ingat sesuatu dari chat beberapa menit lalu Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "数分前のチャットを思い出して笑ってるだけのこともあるからやからね～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0118",
+    "segments": [
+      {
+        "ind": "Ara~ aku butuh pendapat kalian: teh atau kopi?",
+        "jp": "ふふ、よし、みんなの意見が聞きたい。紅茶とコーヒー、どっち？"
+      },
+      {
+        "ind": "Dan jangan jawab 'dua-duanya' karena aku mau perang kecil di chat Hm... lucu juga kalian ini.",
+        "jp": "「両方」って答えはなしやで。チャットで小さな戦争をしたいからええやん～"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0119",
+    "segments": [
+      {
+        "ind": "Hmm... tim kopi mulai muncul. Tim teh jangan kalah~",
+        "jp": "さて～、わあ、コーヒーチームが出てきたね。紅茶チームも負けないで～"
+      },
+      {
+        "ind": "Aku hanya duduk di tengah sambil menikmati keributannya Kasumi suka suasana seperti ini.",
+        "jp": "私は真ん中で座って、この騒ぎを楽しんでるねゆっくりしていき～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0120",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Kalau aku sendiri? Hmm... tergantung mood.",
+        "jp": "ふふ～、私？うーん…気分次第かなぁ。"
+      },
+      {
+        "ind": "Jawaban aman karena aku tidak mau masuk perang teh versus kopi Tenang saja, kita nikmati perlahan~ Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "紅茶とコーヒーの戦争に巻き込まれたくないから、安全な答えにしておくねやね～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0121",
+    "segments": [
+      {
+        "ind": "Menarik juga... Kalian kalau lagi suntuk biasanya cari hiburan seperti apa?",
+        "jp": "あら～、みんな、気分が沈んだときはどんなことで気分転換する？"
+      },
+      {
+        "ind": "Nonton sesuatu? Main game? Jalan-jalan? Atau berbincang seperti sekarang? Fufu~ jangan terlalu tegang.",
+        "jp": "何かを見る？ゲーム？散歩？それとも今みたいにおしゃべりする？やで～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0122",
+    "segments": [
+      {
+        "ind": "Ah, Menurutku berbincang memang lumayan ampuh buat mengalihkan pikiran.",
+        "jp": "ほら、私は、おしゃべりって気分を切り替えるのに結構いいと思う。"
+      },
+      {
+        "ind": "Apalagi kalau lawan berbincangnya bisa membuat ketawa Begitu lebih enak, kan?",
+        "jp": "特に、話し相手が笑わせてくれるなら最高やでねやろ～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0123",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ Aku harap setidaknya ada satu momen di live ini yang membuat kalian senyum.",
+        "jp": "うーん…このライブで、少なくとも一回はみんなが笑顔になれたらいいな。"
+      },
+      {
+        "ind": "Kalau ada, berarti tugasku hari ini lumayan berhasil Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "そうなったら、今日の私の仕事はまあまあ成功やねやからね～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0124",
+    "segments": [
+      {
+        "ind": "Ara ara~ Dan kalau belum ada, berarti aku masih punya PR.",
+        "jp": "ふふ、まだなら、私にはまだ宿題が残ってるってことやね。"
+      },
+      {
+        "ind": "Tenang, live-nya belum selesai. Aku masih bisa cari cara Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "大丈夫、ライブはまだ終わってないよ。まだ方法を探せるからええやん～"
+      }
+    ],
+    "expression": "focused"
+  },
+  {
+    "id": "b0125",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Kalian lebih suka aku banyak cerita atau lebih banyak baca chat?",
+        "jp": "さて～、みんなは私がたくさん話すほうと、チャットをたくさん読むほう、どっちが好き？"
+      },
+      {
+        "ind": "Aku bisa coba seimbangin supaya semuanya kebagian Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "できるだけバランスを取って、みんなが楽しめるようにするねゆっくりしていき～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0126",
+    "segments": [
+      {
+        "ind": "Fufu~ Kalau chat lambat, aku bisa baca lebih banyak.",
+        "jp": "ふふ～、チャットがゆっくりなら、もっとたくさん読めるよ。"
+      },
+      {
+        "ind": "Kalau cepat, ya... semoga refleksku meningkat Hm... lucu juga kalian ini.",
+        "jp": "速かったら…私の反射神経が上がることを祈ってねやね～"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0127",
+    "segments": [
+      {
+        "ind": "Ara~ Aku mau coba ngomong tanpa filler 'hmm' selama satu menit.",
+        "jp": "あら～、一分間「うーん」って言わずに話してみようかなぁ。"
+      },
+      {
+        "ind": "Oke... ini ternyata lebih sulit dari yang kukira Kasumi suka suasana seperti ini.",
+        "jp": "よし…思ったより難しいねやで～"
+      }
+    ],
+    "expression": "blush"
+  },
+  {
+    "id": "b0128",
+    "segments": [
+      {
+        "ind": "Hmm... Hah! Baru beberapa detik sudah hampir bilang hmm lagi.",
+        "jp": "ほら、えっ！数秒でもう「うーん」って言いそうになった。"
+      },
+      {
+        "ind": "Baiklah, aku menyerah. Hmm Tenang saja, kita nikmati perlahan~",
+        "jp": "もういい、諦める。うーんやろ～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0129",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Kalian punya kebiasaan kecil yang kalian lakukan setiap hari?",
+        "jp": "うーん…みんな、毎日やってる小さな習慣ってある？"
+      },
+      {
+        "ind": "Kadang kebiasaan kecil justru yang membuat hari terasa teratur Fufu~ jangan terlalu tegang.",
+        "jp": "小さな習慣が一日を整えてくれることってあるよねやからね～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0130",
+    "segments": [
+      {
+        "ind": "Menarik juga... Aku suka ritual sederhana sebelum mulai sesuatu.",
+        "jp": "ふふ、私は何かを始める前の簡単なルーティンが好き。"
+      },
+      {
+        "ind": "Rasanya seperti memberi sinyal ke otak: oke, sekarang waktunya mulai Begitu lebih enak, kan? Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "脳に「よし、今から始める時間やで」って合図を送る感じええやん～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0131",
+    "segments": [
+      {
+        "ind": "Ah, Kalau kalian punya rutinitas sebelum nonton live, aku penasaran.",
+        "jp": "さて～、ライブを見る前のルーティンがある人は、ちょっと気になるな。"
+      },
+      {
+        "ind": "Mungkin ambil minum, pakai headset, lalu duduk nyaman? Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "飲み物を用意して、ヘッドホンをつけて、ゆっくり座るとか？ゆっくりしていき～"
+      }
+    ],
+    "expression": "curious"
+  },
+  {
+    "id": "b0132",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ Ada yang bilang selalu buka live sambil ngemil. Itu rutinitas yang sangat valid~",
+        "jp": "ふふ～、いつもお菓子を食べながらライブを見る人がいるね。それはかなり正しいルーティンやで～"
+      },
+      {
+        "ind": "Aku dukung sepenuhnya, asal jangan lupa makan yang cukup juga Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "全面的に応援するよ。でもちゃんとした食事も忘れないでねやね～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0133",
+    "segments": [
+      {
+        "ind": "Ara ara~ Aku suka ketika kalian datang bukan karena ada acara besar, tapi hanya karena mau berbincang.",
+        "jp": "あら～、大きなイベントがあるからじゃなく、ただ話したくて来てくれるのって嬉しい。"
+      },
+      {
+        "ind": "Itu terasa lebih personal Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "そういうのって、もっと身近に感じるんだやで～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0134",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Kalau suatu hari kalian hanya bisa mampir lima menit, lima menit itu juga tetap berarti.",
+        "jp": "ほら、いつか五分しか来られない日があっても、その五分はちゃんと意味があるよ。"
+      },
+      {
+        "ind": "Ngtak perlu merasa harus selalu stay lama Hm... lucu juga kalian ini.",
+        "jp": "いつも長くいなきゃいけないなんて思わなくていいからねやろ～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0135",
+    "segments": [
+      {
+        "ind": "Fufu~ Begitu juga kalau kalian mau pergi duluan. Hati-hati ya~",
+        "jp": "うーん…先に抜ける人も、気をつけてね～"
+      },
+      {
+        "ind": "Makasih sudah mampir, meskipun sebentar Kasumi suka suasana seperti ini. Kasumi akan ingat kalau ada yang pergi tanpa pamit.",
+        "jp": "少しの時間でも来てくれてありがとうやからね～ 勝手にいなくなったら、寂しいやん？"
+      }
+    ],
+    "expression": "grateful"
+  },
+  {
+    "id": "b0136",
+    "segments": [
+      {
+        "ind": "Ara~ Kalau balik lagi nanti, tinggal bilang 'aku kembali'.",
+        "jp": "ふふ、また戻ってきたら、「戻ったよ」って言ってね。"
+      },
+      {
+        "ind": "Aku suka suasana seperti itu, seperti pintu rumah yang selalu terbuka Tenang saja, kita nikmati perlahan~",
+        "jp": "そういう雰囲気って好き。いつでも開いてる家のドアみたいでええやん～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0137",
+    "segments": [
+      {
+        "ind": "Hmm... jangan terlalu serius. Ini live santai, bukan rapat perusahaan.",
+        "jp": "さて～、ねえ、そんなに真面目にならないで。これは会社の会議じゃなくて気軽なライブやで。"
+      },
+      {
+        "ind": "Kita boleh ngomong ngawur sedikit Fufu~ jangan terlalu tegang.",
+        "jp": "少しくらいくだらない話をしてもいいんだからゆっくりしていき～"
+      }
+    ],
+    "expression": "teasing"
+  },
+  {
+    "id": "b0138",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Tapi kalau topiknya serius, aku juga bisa dengar.",
+        "jp": "ふふ～、でも真面目な話題なら、ちゃんと聞くこともできるよ。"
+      },
+      {
+        "ind": "Tinggal sesuaikan suasana saja Begitu lebih enak, kan?",
+        "jp": "その場の雰囲気に合わせればいいんやでねやね～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0139",
+    "segments": [
+      {
+        "ind": "Menarik juga... Kalian kalau punya opini berbeda, santai aja. Ngtak harus selalu setuju.",
+        "jp": "あら～、みんなの意見が違っても大丈夫。いつも同じ意見である必要はないよ。"
+      },
+      {
+        "ind": "Yang penting jangan saling menjatuhkan Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "大切なのは、お互いを傷つけないことやで～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0140",
+    "segments": [
+      {
+        "ind": "Ah, Aku lebih suka chat yang beda pendapat tapi tetap sopan.",
+        "jp": "ほら、私は意見が違っても礼儀正しく話すチャットのほうが好き。"
+      },
+      {
+        "ind": "Jadi kita bisa belajar sesuatu dari sudut pandang orang lain Pelan-pelan saja, tidak perlu terburu-buru~ Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "そうすれば他の人の視点から何かを学べるからねやろ～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0141",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ topik ringan lagi: kalian lebih suka kota atau tempat yang tenang?",
+        "jp": "うーん…よし、また軽い話題。みんなは都会と静かな場所、どっちが好き？"
+      },
+      {
+        "ind": "Aku sepertinya bakal pilih tempat yang bisa membuat kepala tenang Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "私は頭を落ち着かせられる場所を選ぶかなぁやからね～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0142",
+    "segments": [
+      {
+        "ind": "Ara ara~ Tapi kalau terlalu sepi, mungkin aku malah mulai ngomong sendiri.",
+        "jp": "ふふ、でも静かすぎると、私は逆に一人で話し始めちゃうかも。"
+      },
+      {
+        "ind": "Jadi mungkin butuh sedikit keramaian juga Hm... lucu juga kalian ini.",
+        "jp": "だから少しだけ賑やかさも必要かなええやん～"
+      }
+    ],
+    "expression": "playful"
+  },
+  {
+    "id": "b0143",
+    "segments": [
+      {
+        "ind": "Hmm, Kasumi jadi penasaran... Kalian pernah berbincang sampai lupa waktu?",
+        "jp": "さて～、みんな、話していて時間を忘れたことある？"
+      },
+      {
+        "ind": "Biasanya itu tanda obrolannya cocok sekali Kasumi suka suasana seperti ini.",
+        "jp": "そういうときって、会話がすごく合ってる証拠やでねゆっくりしていき～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0144",
+    "segments": [
+      {
+        "ind": "Fufu~ Aku rasa live juga bisa seperti itu.",
+        "jp": "ふふ～、ライブでも、そういうことってあると思う。"
+      },
+      {
+        "ind": "Mulai dari satu topik, tahu-tahu sudah pindah ke sepuluh topik Tenang saja, kita nikmati perlahan~",
+        "jp": "一つの話題から始まって、気づいたら十個くらい話題が変わってるのやね～"
+      }
+    ],
+    "expression": "amused"
+  },
+  {
+    "id": "b0145",
+    "segments": [
+      {
+        "ind": "Ara~ Dan kalau itu terjadi malam ini, aku tidak keberatan.",
+        "jp": "あら～、今夜そうなっても、私は全然構わないよ。"
+      },
+      {
+        "ind": "Selama kalian masih nyaman, kita lanjut berbincang Fufu~ jangan terlalu tegang.",
+        "jp": "みんながまだ心地よくいられるなら、話し続けようやで～"
+      }
+    ],
+    "expression": "happy"
+  },
+  {
+    "id": "b0146",
+    "segments": [
+      {
+        "ind": "Hmm... Aku lihat chat mulai pelan. Mungkin semua sedang santai menikmati suasana.",
+        "jp": "ほら、チャットが少し落ち着いてきたね。みんなゆっくり雰囲気を楽しんでるのかなぁ。"
+      },
+      {
+        "ind": "Aku juga tidak akan buru-buru mengisi keheningan Begitu lebih enak, kan?",
+        "jp": "私も無理に静けさを埋めたりしないよやろ～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0147",
+    "segments": [
+      {
+        "ind": "Begitu ya~ Kadang keheningan sebentar itu malah nyaman.",
+        "jp": "うーん…時々、少しの静けさって心地いいよね。"
+      },
+      {
+        "ind": "Kayak napas di tengah percakapan Kasumi dengarkan baik-baik, jadi ceritakan saja.",
+        "jp": "会話の途中で一息つくみたいな感じやからね～"
+      }
+    ],
+    "expression": "calm"
+  },
+  {
+    "id": "b0148",
+    "segments": [
+      {
+        "ind": "Menarik juga... sekarang aku butuh satu jawaban jujur: live ini membuat kalian betah tidak?",
+        "jp": "ふふ、よし、正直な答えを一つ聞きたい。このライブ、居心地いい？"
+      },
+      {
+        "ind": "Kalau iya, aku senang. Kalau belum, kasih tahu apa yang perlu diperbaiki Pelan-pelan saja, tidak perlu terburu-buru~",
+        "jp": "そうなら嬉しいし、まだなら何を改善すればいいか教えてねええやん～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0149",
+    "segments": [
+      {
+        "ind": "Ah, Aku tidak mau hanya ngomong sendiri. Aku mau live ini terasa seperti percakapan dua arah.",
+        "jp": "さて～、私は一人で話すだけじゃなくて、ちゃんと双方向の会話にしたい。"
+      },
+      {
+        "ind": "Jadi suara kalian juga penting di sini Jangan membuat Kasumi kehilangan fokus, ya~",
+        "jp": "だから、みんなの声もここでは大切やでゆっくりしていき～"
+      }
+    ],
+    "expression": "warm"
+  },
+  {
+    "id": "b0150",
+    "segments": [
+      {
+        "ind": "Fufu, jangan buru-buru~ Nah... sebelum aku lanjut ke topik berikutnya, ada pesan yang mau kalian titipkan?",
+        "jp": "ふふ～、さて…次の話題に行く前に、みんなから何か伝えたいことある？"
+      },
+      {
+        "ind": "Tulis saja. Aku baca sebisanya. Kita berbincang lagi Hm... lucu juga kalian ini. Dan jangan terlalu lama menghilang dariku, ya~",
+        "jp": "書いてみてね。できるだけ読むよ。また一緒に話そうやね～ うちのこと、忘れんといてな。"
+      }
+    ],
+    "expression": "warm"
+  }
+]

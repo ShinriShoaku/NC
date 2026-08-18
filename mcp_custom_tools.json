@@ -1,0 +1,22 @@
+{
+  "tools": [
+    {
+      "name": "example_http_tool",
+      "description": "Contoh tool kustom — memanggil endpoint HTTP eksternal. Edit JSON ini langsung, atau hapus kalau tidak dipakai.",
+      "category": "custom",
+      "type": "http",
+      "method": "GET",
+      "url": "https://api.example.com/lookup?q={query}",
+      "headers": {},
+      "body": null,
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "description": "Kata kunci pencarian"
+        }
+      ]
+    }
+  ]
+}
