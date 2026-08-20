@@ -1,0 +1,21 @@
+{
+  "chatters": {},
+  "likers": {
+    "Shinri": 5
+  },
+  "sharers": [
+    "Shinri"
+  ],
+  "gifters": {
+    "Shinri": [
+      {
+        "gift": "Rose",
+        "count": 2
+      }
+    ]
+  },
+  "followers": [
+    "Shinri"
+  ],
+  "start_ts": "2026-08-20T10:28:14.962953+00:00"
+}

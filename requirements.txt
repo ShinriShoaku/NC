@@ -1,0 +1,13 @@
+# Copied/derived from what legacy/ actually imports.
+# Adjust versions to what already works in your current environment;
+# these are unpinned so `pip install -r requirements.txt` doesn't fight
+# a working install.
+openai
+websockets
+sounddevice
+numpy
+scipy
+edge-tts
+pydub
+pytest
+httpx

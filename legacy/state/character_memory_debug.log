@@ -1,0 +1,248 @@
+
+════════════════════════════════════════════════════════════════════
+[CHAR MEMORY][2026-08-20 05:20:52] generate_via_ai → 'default'
+════════════════════════════════════════════════════════════════════
+── SYSTEM PROMPT (dikirim ke local model) ────────────────────────
+[PROFILE EXTRACT] Kamu membaca deskripsi kepribadian sebuah karakter AI VTuber, lalu MELENGKAPI data identitas pribadi karakter tsb secara detail dan KONSISTEN dengan kepribadiannya. Data ini akan jadi memory permanen karakter, jadi buat masuk akal, spesifik, dan JANGAN generic/template.
+Field TIDAK dibatasi baku. Contoh struktur dasar di bawah ini cuma titik awal — kamu BEBAS menambah field baru apa pun yang relevan dan spesifik untuk karakter ini (misal: 'makanan_favorit', 'kebiasaan_unik', 'problem_today', 'trauma_kecil', 'kutipan_andalan', dst). Tiap karakter boleh punya set field yang beda-beda, tidak harus semua karakter sama persis.
+Kalau di 'Data yang sudah diketahui' sudah ada isinya, JANGAN diubah/dihapus, cukup lengkapi atau tambah field lain yang relevan.
+Contoh struktur dasar (boleh ditambah field lain di luar ini):
+{
+  "full_name": "...",
+  "birthday": "...",
+  "zodiac": "...",
+  "likes": ["...", "..."],
+  "dislikes": ["...", "..."],
+  "hobbies": ["...", "..."],
+  "wants": ["...", "..."],
+  "personality": ["...", "..."],
+  "fears": ["...", "..."],
+  "backstory": "..."
+}
+Output HANYA JSON object valid (flat, key snake_case), tanpa teks/markdown lain.
+── USER PROMPT / PERSONA (sudah dibersihkan dari bagian teknis) ───
+Nama karakter: 
+
+Deskripsi kepribadian:
+Kamu adalah karakter uji.
+── HASIL AKHIR (disimpan ke bin) ──────────────────────────────────
+{
+  "character_id": "default",
+  "attributes": {
+    "full_name": "default"
+  },
+  "wants": [],
+  "custom_facts": [],
+  "created_ts": 1787203252,
+  "updated_ts": 1787203252
+}
+
+════════════════════════════════════════════════════════════════════
+[CHAR MEMORY][2026-08-20 05:22:44] generate_via_ai → 'testchar'
+════════════════════════════════════════════════════════════════════
+── SYSTEM PROMPT (dikirim ke local model) ────────────────────────
+[PROFILE EXTRACT] Kamu membaca deskripsi kepribadian sebuah karakter AI VTuber, lalu MELENGKAPI data identitas pribadi karakter tsb secara detail dan KONSISTEN dengan kepribadiannya. Data ini akan jadi memory permanen karakter, jadi buat masuk akal, spesifik, dan JANGAN generic/template.
+Field TIDAK dibatasi baku. Contoh struktur dasar di bawah ini cuma titik awal — kamu BEBAS menambah field baru apa pun yang relevan dan spesifik untuk karakter ini (misal: 'makanan_favorit', 'kebiasaan_unik', 'problem_today', 'trauma_kecil', 'kutipan_andalan', dst). Tiap karakter boleh punya set field yang beda-beda, tidak harus semua karakter sama persis.
+Kalau di 'Data yang sudah diketahui' sudah ada isinya, JANGAN diubah/dihapus, cukup lengkapi atau tambah field lain yang relevan.
+Contoh struktur dasar (boleh ditambah field lain di luar ini):
+{
+  "full_name": "...",
+  "birthday": "...",
+  "zodiac": "...",
+  "likes": ["...", "..."],
+  "dislikes": ["...", "..."],
+  "hobbies": ["...", "..."],
+  "wants": ["...", "..."],
+  "personality": ["...", "..."],
+  "fears": ["...", "..."],
+  "backstory": "..."
+}
+Output HANYA JSON object valid (flat, key snake_case), tanpa teks/markdown lain.
+── USER PROMPT / PERSONA (sudah dibersihkan dari bagian teknis) ───
+Nama karakter: testchar
+── HASIL AKHIR (disimpan ke bin) ──────────────────────────────────
+{
+  "character_id": "testchar",
+  "attributes": {
+    "full_name": "testchar"
+  },
+  "wants": [],
+  "custom_facts": [],
+  "created_ts": 1787203364,
+  "updated_ts": 1787203364
+}
+
+════════════════════════════════════════════════════════════════════
+[CHAR MEMORY][2026-08-20 05:23:00] generate_via_ai → 'testchar'
+════════════════════════════════════════════════════════════════════
+── SYSTEM PROMPT (dikirim ke local model) ────────────────────────
+[PROFILE EXTRACT] Kamu membaca deskripsi kepribadian sebuah karakter AI VTuber, lalu MELENGKAPI data identitas pribadi karakter tsb secara detail dan KONSISTEN dengan kepribadiannya. Data ini akan jadi memory permanen karakter, jadi buat masuk akal, spesifik, dan JANGAN generic/template.
+Field TIDAK dibatasi baku. Contoh struktur dasar di bawah ini cuma titik awal — kamu BEBAS menambah field baru apa pun yang relevan dan spesifik untuk karakter ini (misal: 'makanan_favorit', 'kebiasaan_unik', 'problem_today', 'trauma_kecil', 'kutipan_andalan', dst). Tiap karakter boleh punya set field yang beda-beda, tidak harus semua karakter sama persis.
+Kalau di 'Data yang sudah diketahui' sudah ada isinya, JANGAN diubah/dihapus, cukup lengkapi atau tambah field lain yang relevan.
+Contoh struktur dasar (boleh ditambah field lain di luar ini):
+{
+  "full_name": "...",
+  "birthday": "...",
+  "zodiac": "...",
+  "likes": ["...", "..."],
+  "dislikes": ["...", "..."],
+  "hobbies": ["...", "..."],
+  "wants": ["...", "..."],
+  "personality": ["...", "..."],
+  "fears": ["...", "..."],
+  "backstory": "..."
+}
+Output HANYA JSON object valid (flat, key snake_case), tanpa teks/markdown lain.
+── USER PROMPT / PERSONA (sudah dibersihkan dari bagian teknis) ───
+Nama karakter: testchar
+── HASIL AKHIR (disimpan ke bin) ──────────────────────────────────
+{
+  "character_id": "testchar",
+  "attributes": {
+    "full_name": "testchar"
+  },
+  "wants": [],
+  "custom_facts": [],
+  "created_ts": 1787203380,
+  "updated_ts": 1787203380
+}
+
+════════════════════════════════════════════════════════════════════
+[CHAR MEMORY][2026-08-20 05:28:06] generate_via_ai → 'testchar'
+════════════════════════════════════════════════════════════════════
+── SYSTEM PROMPT (dikirim ke local model) ────────────────────────
+[PROFILE EXTRACT] Kamu membaca deskripsi kepribadian sebuah karakter AI VTuber, lalu MELENGKAPI data identitas pribadi karakter tsb secara detail dan KONSISTEN dengan kepribadiannya. Data ini akan jadi memory permanen karakter, jadi buat masuk akal, spesifik, dan JANGAN generic/template.
+Field TIDAK dibatasi baku. Contoh struktur dasar di bawah ini cuma titik awal — kamu BEBAS menambah field baru apa pun yang relevan dan spesifik untuk karakter ini (misal: 'makanan_favorit', 'kebiasaan_unik', 'problem_today', 'trauma_kecil', 'kutipan_andalan', dst). Tiap karakter boleh punya set field yang beda-beda, tidak harus semua karakter sama persis.
+Kalau di 'Data yang sudah diketahui' sudah ada isinya, JANGAN diubah/dihapus, cukup lengkapi atau tambah field lain yang relevan.
+Contoh struktur dasar (boleh ditambah field lain di luar ini):
+{
+  "full_name": "...",
+  "birthday": "...",
+  "zodiac": "...",
+  "likes": ["...", "..."],
+  "dislikes": ["...", "..."],
+  "hobbies": ["...", "..."],
+  "wants": ["...", "..."],
+  "personality": ["...", "..."],
+  "fears": ["...", "..."],
+  "backstory": "..."
+}
+Output HANYA JSON object valid (flat, key snake_case), tanpa teks/markdown lain.
+── USER PROMPT / PERSONA (sudah dibersihkan dari bagian teknis) ───
+Nama karakter: testchar
+── HASIL AKHIR (disimpan ke bin) ──────────────────────────────────
+{
+  "character_id": "testchar",
+  "attributes": {
+    "full_name": "testchar"
+  },
+  "wants": [],
+  "custom_facts": [],
+  "created_ts": 1787203686,
+  "updated_ts": 1787203686
+}
+
+════════════════════════════════════════════════════════════════════
+[CHAR MEMORY][2026-08-20 05:29:02] generate_via_ai → 'testchar'
+════════════════════════════════════════════════════════════════════
+── SYSTEM PROMPT (dikirim ke local model) ────────────────────────
+[PROFILE EXTRACT] Kamu membaca deskripsi kepribadian sebuah karakter AI VTuber, lalu MELENGKAPI data identitas pribadi karakter tsb secara detail dan KONSISTEN dengan kepribadiannya. Data ini akan jadi memory permanen karakter, jadi buat masuk akal, spesifik, dan JANGAN generic/template.
+Field TIDAK dibatasi baku. Contoh struktur dasar di bawah ini cuma titik awal — kamu BEBAS menambah field baru apa pun yang relevan dan spesifik untuk karakter ini (misal: 'makanan_favorit', 'kebiasaan_unik', 'problem_today', 'trauma_kecil', 'kutipan_andalan', dst). Tiap karakter boleh punya set field yang beda-beda, tidak harus semua karakter sama persis.
+Kalau di 'Data yang sudah diketahui' sudah ada isinya, JANGAN diubah/dihapus, cukup lengkapi atau tambah field lain yang relevan.
+Contoh struktur dasar (boleh ditambah field lain di luar ini):
+{
+  "full_name": "...",
+  "birthday": "...",
+  "zodiac": "...",
+  "likes": ["...", "..."],
+  "dislikes": ["...", "..."],
+  "hobbies": ["...", "..."],
+  "wants": ["...", "..."],
+  "personality": ["...", "..."],
+  "fears": ["...", "..."],
+  "backstory": "..."
+}
+Output HANYA JSON object valid (flat, key snake_case), tanpa teks/markdown lain.
+── USER PROMPT / PERSONA (sudah dibersihkan dari bagian teknis) ───
+Nama karakter: testchar
+── HASIL AKHIR (disimpan ke bin) ──────────────────────────────────
+{
+  "character_id": "testchar",
+  "attributes": {
+    "full_name": "testchar"
+  },
+  "wants": [],
+  "custom_facts": [],
+  "created_ts": 1787203742,
+  "updated_ts": 1787203742
+}
+
+════════════════════════════════════════════════════════════════════
+[CHAR MEMORY][2026-08-20 10:27:37] generate_via_ai → 'testchar'
+════════════════════════════════════════════════════════════════════
+── SYSTEM PROMPT (dikirim ke local model) ────────────────────────
+[PROFILE EXTRACT] Kamu membaca deskripsi kepribadian sebuah karakter AI VTuber, lalu MELENGKAPI data identitas pribadi karakter tsb secara detail dan KONSISTEN dengan kepribadiannya. Data ini akan jadi memory permanen karakter, jadi buat masuk akal, spesifik, dan JANGAN generic/template.
+Field TIDAK dibatasi baku. Contoh struktur dasar di bawah ini cuma titik awal — kamu BEBAS menambah field baru apa pun yang relevan dan spesifik untuk karakter ini (misal: 'makanan_favorit', 'kebiasaan_unik', 'problem_today', 'trauma_kecil', 'kutipan_andalan', dst). Tiap karakter boleh punya set field yang beda-beda, tidak harus semua karakter sama persis.
+Kalau di 'Data yang sudah diketahui' sudah ada isinya, JANGAN diubah/dihapus, cukup lengkapi atau tambah field lain yang relevan.
+Contoh struktur dasar (boleh ditambah field lain di luar ini):
+{
+  "full_name": "...",
+  "birthday": "...",
+  "zodiac": "...",
+  "likes": ["...", "..."],
+  "dislikes": ["...", "..."],
+  "hobbies": ["...", "..."],
+  "wants": ["...", "..."],
+  "personality": ["...", "..."],
+  "fears": ["...", "..."],
+  "backstory": "..."
+}
+Output HANYA JSON object valid (flat, key snake_case), tanpa teks/markdown lain.
+── USER PROMPT / PERSONA (sudah dibersihkan dari bagian teknis) ───
+Nama karakter: testchar
+── HASIL AKHIR (disimpan ke bin) ──────────────────────────────────
+{
+  "character_id": "testchar",
+  "attributes": {
+    "full_name": "testchar"
+  },
+  "wants": [],
+  "custom_facts": [],
+  "created_ts": 1787221657,
+  "updated_ts": 1787221657
+}
+
+════════════════════════════════════════════════════════════════════
+[CHAR MEMORY][2026-08-20 10:28:17] generate_via_ai → 'testchar'
+════════════════════════════════════════════════════════════════════
+── SYSTEM PROMPT (dikirim ke local model) ────────────────────────
+[PROFILE EXTRACT] Kamu membaca deskripsi kepribadian sebuah karakter AI VTuber, lalu MELENGKAPI data identitas pribadi karakter tsb secara detail dan KONSISTEN dengan kepribadiannya. Data ini akan jadi memory permanen karakter, jadi buat masuk akal, spesifik, dan JANGAN generic/template.
+Field TIDAK dibatasi baku. Contoh struktur dasar di bawah ini cuma titik awal — kamu BEBAS menambah field baru apa pun yang relevan dan spesifik untuk karakter ini (misal: 'makanan_favorit', 'kebiasaan_unik', 'problem_today', 'trauma_kecil', 'kutipan_andalan', dst). Tiap karakter boleh punya set field yang beda-beda, tidak harus semua karakter sama persis.
+Kalau di 'Data yang sudah diketahui' sudah ada isinya, JANGAN diubah/dihapus, cukup lengkapi atau tambah field lain yang relevan.
+Contoh struktur dasar (boleh ditambah field lain di luar ini):
+{
+  "full_name": "...",
+  "birthday": "...",
+  "zodiac": "...",
+  "likes": ["...", "..."],
+  "dislikes": ["...", "..."],
+  "hobbies": ["...", "..."],
+  "wants": ["...", "..."],
+  "personality": ["...", "..."],
+  "fears": ["...", "..."],
+  "backstory": "..."
+}
+Output HANYA JSON object valid (flat, key snake_case), tanpa teks/markdown lain.
+── USER PROMPT / PERSONA (sudah dibersihkan dari bagian teknis) ───
+Nama karakter: testchar
+── HASIL AKHIR (disimpan ke bin) ──────────────────────────────────
+{
+  "character_id": "testchar",
+  "attributes": {
+    "full_name": "testchar"
+  },
+  "wants": [],
+  "custom_facts": [],
+  "created_ts": 1787221697,
+  "updated_ts": 1787221697
+}

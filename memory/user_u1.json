@@ -1,0 +1,28 @@
+{
+  "user_id": "u1",
+  "username": "Shinri",
+  "info_user": [],
+  "romance_status": "",
+  "romance_points": 0,
+  "note": [],
+  "gift_history": [
+    {
+      "gift": "Rose",
+      "count": 2,
+      "ts": "2026-08-20T10:27:21.654725+00:00"
+    },
+    {
+      "gift": "Rose",
+      "count": 2,
+      "ts": "2026-08-20T10:27:36.445793+00:00"
+    },
+    {
+      "gift": "Rose",
+      "count": 2,
+      "ts": "2026-08-20T10:28:15.469929+00:00"
+    }
+  ],
+  "vip_user": false,
+  "last_chat_timestamp": "Kamis, 20 Agustus 2026, 10:27 AM",
+  "_last_chat_iso": "2026-08-20T10:27:21.553225+00:00"
+}
